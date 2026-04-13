@@ -62,3 +62,31 @@ POX classifies each packet and prints:
 - Mininet Docs: http://mininet.org/walkthrough/
 - Open vSwitch: https://www.openvswitch.org/
 
+## Proof of Execution
+
+### 1. Controller Initialization
+![Screenshot 1](screenshots/1.png)
+
+### 2. Pingall Result
+![Screenshot 2](screenshots/2.png)
+
+### 3. ICMP Classification
+![Screenshot 3](screenshots/3.png)
+
+### 4. TCP iperf Test
+![Screenshot 4](screenshots/4.png)
+
+### 5. UDP iperf Test
+![Screenshot 5](screenshots/5.png)
+
+### 6. Flow Table Dump
+![Screenshot 6](screenshots/6.png)
+
+### 7. Port Statistics
+![Screenshot 7](screenshots/7.png)
+
+### 8. Traffic Classification Statistics
+![Screenshot 8](screenshots/8.png)
+
+### 9. Final Stats
+![Screenshot 9](screenshots/9.png)
